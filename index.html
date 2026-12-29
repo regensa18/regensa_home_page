@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regensa Annaafii Tjahjanto: Backend Engineer</title>
+  <meta name="description" content="Backend software engineer with 6+ years in fintech payments and supply chain systems. Building QRIS payment infrastructure at Virgo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@600;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply a saved theme before first paint, so the page doesn't flash.
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#cv" data-tab-link="cv"><span class="dot-red"></span>REGENSA</a>
+      <nav class="tabs" role="tablist" aria-label="Sections">
+        <a href="#cv" role="tab" data-tab-link="cv">Résumé</a>
+        <a href="#projects" role="tab" data-tab-link="projects">Projects</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="mailto:regensacahyanto6@gmail.com">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle light / dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================== RÉSUMÉ ====================== -->
+    <section id="tab-cv" class="tab" data-tab="cv">
+
+      <div class="hero dotgrid">
+        <p class="eyebrow mono">BACKEND ENGINEER · JAKARTA, ID</p>
+        <h1 class="hero-title">Regensa Annaafii<br>Tjahjanto</h1>
+        <p class="hero-sub">Building QRIS payment infrastructure at Virgo.<br class="br-wide"> Six years of fintech and supply chain backends.</p>
+        <div class="hero-links">
+          <a class="pill pill-dark" href="mailto:regensacahyanto6@gmail.com">Email me</a>
+          <a class="pill" href="https://www.linkedin.com/in/regensa-cahyanto/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="pill" href="https://github.com/regensa18" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <!-- stats -->
+        <div class="stats">
+          <div class="stat"><span class="stat-num dot">6+</span><span class="stat-label mono">YEARS IN BACKEND</span></div>
+          <div class="stat"><span class="stat-num dot">1000+</span><span class="stat-label mono">QRIS TX / DAY</span></div>
+          <div class="stat"><span class="stat-num dot">200+</span><span class="stat-label mono">DELIVERY HUBS ON QRIS</span></div>
+          <div class="stat"><span class="stat-num dot">50+</span><span class="stat-label mono">PROD INCIDENTS RESOLVED</span></div>
+        </div>
+
+        <!-- summary -->
+        <section class="block">
+          <h2 class="label mono"><span class="idx">01</span> SUMMARY</h2>
+          <p class="lede">Backend software engineer with 6+ years of experience in fintech payments and supply chain systems. I work in clean architecture, microservices and data-driven backend systems. I hold a Computer Science degree from the University of Indonesia, with formal training in data science and intelligent systems.</p>
+        </section>
+
+        <!-- experience -->
+        <section class="block">
+          <h2 class="label mono"><span class="idx">02</span> EXPERIENCE</h2>
+
+          <article class="card company">
+            <div class="company-head">
+              <div class="logo" data-mono="V"><img src="assets/logos/virgo.png" alt="Virgo logo" onerror="this.remove()"></div>
+              <div>
+                <h3><a class="ext" href="https://virgoku.id/" target="_blank" rel="noopener">Virgo<span class="arr">↗</span></a></h3>
+                <p class="muted">A fintech company focused on financial inclusion · Jakarta</p>
+              </div>
+            </div>
+
+            <div class="role">
+              <div class="role-head"><h4>Middle Backend Engineer</h4><span class="date mono">AUG 2022 — PRESENT</span></div>
+              <ul>
+                <li>Build and maintain the QRIS payment backend: <b>1000+ transactions a day</b> across tens of thousands of stores, including merchant onboarding.</li>
+                <li>Fixed <b>200+ mismatched QRIS transactions</b> over 4 years for the Central Bank's weekly report, working with the Financial Operations team.</li>
+                <li>Built the backend integration between QRIS and logistics provider <b>ID Express</b>, so couriers in <b>200+ delivery hubs</b> can take QRIS payments.</li>
+                <li>Redesigned the e-wallet core into an <b>order-based architecture</b> for phase 2 transactions, updating the historical ledger and pending bill payment workflows.</li>
+                <li>Designed a <b>multi-source-of-funds</b> system for external co-branded e-wallets: account binding, unbinding and native balance inquiry.</li>
+                <li>Built an internal company management app in <b>Go</b> with location-verified biometric attendance and daily shift schedules for <b>700+ users</b>.</li>
+                <li>Designed the account-linkage feature with <b>Aladin Bank</b>, letting <b>5,000+ users</b> link their bank accounts to Virgo.</li>
+                <li>Diagnosed and resolved <b>50+ critical production issues</b>, shortening Virgo's resolution time.</li>
+              </ul>
+            </div>
+
+            <div class="role">
+              <div class="role-head"><h4>Junior Backend Engineer</h4><span class="date mono">SEP 2021 — AUG 2022</span></div>
+              <ul>
+                <li>Migrated legacy gRPC and HTTP endpoints to a cleaner architecture, cutting transaction info API response time by <b>~15%</b>.</li>
+                <li>Designed the system flow for a third-party partnership that raised user registrations by <b>10%</b>.</li>
+                <li>Shipped Personal Finance Management features that track expenses for <b>5,000+ users</b>, with product, engineering and marketing.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card company">
+            <div class="company-head">
+              <div class="logo" data-mono="A"><img src="assets/logos/advotics-dark-text.svg" alt="Advotics logo" onerror="this.remove()"></div>
+              <div>
+                <h3><a class="ext" href="https://www.advotics.com/en" target="_blank" rel="noopener">Advotics<span class="arr">↗</span></a></h3>
+                <p class="muted">Supply chain management solutions in Southeast Asia · Jakarta</p>
+              </div>
+            </div>
+
+            <div class="role">
+              <div class="role-head"><h4>Software Development Engineer</h4><span class="date mono">JUL 2020 — SEP 2021</span></div>
+              <ul>
+                <li>Developed <b>20+ API endpoints</b>, from design to implementation, serving <b>1,000+ users</b>.</li>
+                <li>Delivered <b>10+ features</b> for one of Advotics' main clients, impacting <b>100+ field users</b>.</li>
+                <li>Integrated and monitored <b>10+ data pipelines</b> feeding the data warehouse for analytics.</li>
+                <li>Resolved critical production issues using <b>Grafana</b> monitoring, improving service reliability.</li>
+                <li>Implemented <b>10+ features</b> in Advotics' software, used by <b>10+ Advotics clients</b>.</li>
+                <li>Designed <b>15+ new database schemas</b> for upcoming features.</li>
+              </ul>
+            </div>
+            <div class="role">
+              <div class="role-head"><h4>Software Development Engineer (Part-time)</h4><span class="date mono">SEP 2019 — JUL 2020</span></div>
+              <ul>
+                <li>Implemented <b>5+ new features</b> in Advotics' software to help users manage their product orders.</li>
+                <li>Designed new database schemas for upcoming features.</li>
+              </ul>
+            </div>
+            <div class="role">
+              <div class="role-head"><h4>Software Development Engineer Intern</h4><span class="date mono">JUN 2019 — AUG 2019</span></div>
+              <ul>
+                <li>Developed <b>10 backend API endpoints</b> (Java, Spring Boot) for the <b>geo-analytics</b> feature of the Advowork platform, aggregating sales-visit and sales-order data at national, provincial and city level.</li>
+                <li>Modified the <b>MySQL</b> database schema and extended the ETL workers module to process and populate new data for the feature.</li>
+                <li>Built front-end pages for the feature in <b>Vue.js</b>, working within an Agile/Scrum team.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card company">
+            <div class="company-head">
+              <div class="logo logo-dark" data-mono="UI"><img src="assets/logos/ui.svg" alt="University of Indonesia logo" onerror="this.remove()"></div>
+              <div>
+                <h3>University of Indonesia</h3>
+                <p class="muted">Depok</p>
+              </div>
+            </div>
+            <div class="role">
+              <div class="role-head"><h4>Teaching Assistant</h4><span class="date mono">SEP 2018 — JAN 2019</span></div>
+              <ul>
+                <li>Assisted in Introductory Web Design and Programming; graded and tutored 20+ students.</li>
+              </ul>
+            </div>
+          </article>
+        </section>
+
+        <!-- personal projects (short, links to tab) -->
+        <section class="block">
+          <h2 class="label mono"><span class="idx">03</span> PERSONAL PROJECTS</h2>
+          <div class="bento">
+            <article class="card tile">
+              <span class="date mono">AUG 2026 — NOV 2026</span>
+              <h3><a class="ext" href="https://github.com/regensa18/qris-credit-scoring-engine" target="_blank" rel="noopener">QRIS Credit Scoring Engine<span class="arr">↗</span></a></h3>
+              <p class="muted">An explainable, rule-based credit eligibility engine in Python that scores QRIS transaction history for Indonesian MSMEs (0–100), with a Bahasa Indonesia explanation for every rule, following POJK 29/2024 transparency principles.</p>
+              <p class="muted">Hexagonal architecture with a pure-function core, so the reasoning engine can later be swapped for a neurosymbolic one. Fair handling of temporary closures and ended businesses.</p>
+              <div class="chips"><span>Python</span><span>Hexagonal</span><span>pytest</span></div>
+            </article>
+            <article class="card tile">
+              <span class="date mono">JUL 2026 — AUG 2026</span>
+              <h3><a class="ext" href="https://github.com/regensa18/qris_synthetic_data_generation" target="_blank" rel="noopener">Synthetic QRIS Transaction Generator<span class="arr">↗</span></a></h3>
+              <p class="muted">A Python generator producing one CSV per merchant across six archetypes (steady, growing, declining, volatile, seasonal, event-based), with optional temporary closures.</p>
+              <p class="muted">Calibrated to MSME scales using only public standards and MCC codes, so the dataset holds no real or proprietary data.</p>
+              <div class="chips"><span>numpy</span><span>pandas</span><span>Data engineering</span></div>
+            </article>
+          </div>
+          <a class="more" href="#projects" data-tab-link="projects">See the front end in Projects →</a>
+        </section>
+
+        <!-- education + skills -->
+        <section class="block two-col">
+          <div>
+            <h2 class="label mono"><span class="idx">04</span> EDUCATION</h2>
+            <div class="card">
+              <div class="company-head">
+                <div class="logo logo-dark" data-mono="UI"><img src="assets/logos/ui.svg" alt="" onerror="this.remove()"></div>
+                <div>
+                  <h3>University of Indonesia</h3>
+                  <p class="muted">B.Sc. Computer Science · GPA 3.36/4</p>
+                </div>
+              </div>
+              <p class="date mono">AUG 2016 — OCT 2020</p>
+              <p class="muted small">Coursework: Intelligent Systems, Data Science &amp; Analytics, Data Mining.</p>
+              <p class="muted small">Thesis: Semantic Web Development of DBpedia Indonesia 2.0.</p>
+            </div>
+
+            <h2 class="label mono gap"><span class="idx">05</span> VOLUNTEERING</h2>
+            <div class="card">
+              <div class="company-head">
+                <div class="logo" data-mono="SA"><img src="assets/logos/sahabat-anak.png" alt="Sahabat Anak logo" onerror="this.remove()"></div>
+                <div>
+                  <h3><a class="ext" href="https://sahabatanak.org/" target="_blank" rel="noopener">Sahabat Anak<span class="arr">↗</span></a></h3>
+                  <p class="muted">Volunteer Staff</p>
+                </div>
+              </div>
+              <p class="date mono">SEP 2023 — JUL 2024</p>
+              <p class="muted small">Taught basic maths and English every week to 10+ underserved children in East Jakarta, and helped run community gatherings.</p>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="label mono"><span class="idx">06</span> SKILLS</h2>
+            <div class="card skills">
+              <div><span class="mono k">LANGUAGES</span><div class="chips"><span>Python</span><span>Go</span><span>Java</span><span>Kotlin</span><span>C</span><span>Flutter</span></div></div>
+              <div><span class="mono k">WEB</span><div class="chips"><span>REST</span><span>gRPC</span><span>Django</span><span>HTML</span><span>CSS</span></div></div>
+              <div><span class="mono k">DATABASES</span><div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MySQL</span></div></div>
+              <div><span class="mono k">DATA &amp; TESTING</span><div class="chips"><span>pandas</span><span>numpy</span><span>pytest</span></div></div>
+              <div><span class="mono k">ARCHITECTURE</span><div class="chips"><span>Hexagonal</span><span>Clean Architecture</span><span>Microservices</span><span>Monolith</span><span>Unit &amp; E2E testing</span></div></div>
+              <div><span class="mono k">AI-ASSISTED DEV</span><div class="chips"><span>Claude Code</span><span>LLM coding tools</span></div></div>
+              <div><span class="mono k">MONITORING</span><div class="chips"><span>Grafana</span><span>Datadog</span></div></div>
+              <div><span class="mono k">SPOKEN</span><div class="chips"><span>Indonesian · native</span><span>English · IELTS 7.5</span><span>German · A1</span><span>Mandarin · A1</span></div></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ====================== PROJECTS ====================== -->
+    <section id="tab-projects" class="tab" data-tab="projects" hidden>
+      <div class="hero hero-sm dotgrid">
+        <p class="eyebrow mono">PROJECTS · 01</p>
+        <h1 class="hero-title">Things I've built.</h1>
+        <p class="hero-sub">Personal work, end to end.</p>
+      </div>
+
+      <div class="wrap">
+        <article class="project">
+          <a class="project-visual card dark" href="https://credit-demo.regensa.my.id" target="_blank" rel="noopener" aria-label="Open the live credit scoring demo">
+            <div class="mock-head mono"><span class="dot-red"></span> HASIL PENILAIAN · SYNTHETIC MERCHANT</div>
+            <div class="gauge">
+              <svg viewBox="0 0 200 120" aria-hidden="true">
+                <path d="M20 100 A80 80 0 0 1 180 100" class="g-track"/>
+                <path d="M20 100 A80 80 0 0 1 180 100" class="g-fill" pathLength="100" stroke-dasharray="74 100"/>
+              </svg>
+              <div class="gauge-num"><span class="dot">74</span><span class="mono">/ 100</span></div>
+            </div>
+            <div class="verdict mono">● LAYAK · ELIGIBLE FOR SURVEY</div>
+            <div class="waterfall" aria-hidden="true">
+              <div class="wf"><span class="mono">BASE</span><i style="--w:50%"></i></div>
+              <div class="wf up"><span class="mono">CONSISTENCY</span><i style="--o:50%;--w:12%"></i></div>
+              <div class="wf up"><span class="mono">GROWTH</span><i style="--o:62%;--w:9%"></i></div>
+              <div class="wf down"><span class="mono">VOLATILITY</span><i style="--o:66%;--w:5%"></i></div>
+              <div class="wf up"><span class="mono">TENURE</span><i style="--o:66%;--w:8%"></i></div>
+            </div>
+          </a>
+
+          <div class="project-body">
+            <span class="date mono">DEC 2026 — PRESENT · FRONT END</span>
+            <h2>QRIS Credit Scoring: Demo Front End</h2>
+            <p class="lede">A web page that puts the credit scoring engine in front of a rural bank (BPR) loan officer. Pick a synthetic merchant or build your own, look at its transactions, run the engine, and read an explained result.</p>
+            <ul class="features">
+              <li><b>Data in two clicks.</b> Choose a preset merchant, or set your own archetype, volume, seasonality and closures in the custom form.</li>
+              <li><b>An explained result.</b> The verdict, next steps for the field survey, a score gauge and a waterfall that shows how each rule moved the score.</li>
+              <li><b>Two readers.</b> One switch rewrites the explanations for the loan officer or, in plain words, for the business owner.</li>
+              <li><b>Bahasa Indonesia or English, light or dark,</b> on desktop and phones.</li>
+              <li><b>One-command demo.</b> Docker Compose runs the front end, the scoring engine and the data generator together.</li>
+            </ul>
+            <div class="arch mono">
+              <span>BROWSER</span><em>→</em><span>GENERATOR API</span><em>→ CSV →</em><span>SCORING ENGINE</span>
+            </div>
+            <div class="chips"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>TanStack Query</span><span>react-hook-form</span><span>Recharts</span><span>i18next</span><span>Vitest</span><span>Docker</span></div>
+            <div class="hero-links left">
+              <a class="pill pill-dark" href="https://credit-demo.regensa.my.id" target="_blank" rel="noopener">Try the live demo ↗</a>
+              <a class="pill" href="https://github.com/regensa18/fe_credit_scoring_engine" target="_blank" rel="noopener">View on GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner mono">
+      <span>© 2026 REGENSA ANNAAFII TJAHJANTO</span>
+      <span><a href="mailto:regensacahyanto6@gmail.com">EMAIL</a> · <a href="https://www.linkedin.com/in/regensa-cahyanto/" target="_blank" rel="noopener">LINKEDIN</a> · <a href="https://github.com/regensa18" target="_blank" rel="noopener">GITHUB</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
